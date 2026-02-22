@@ -19,16 +19,18 @@ export default function ShopeeExportPage() {
         <div className="mt-8 flex flex-wrap gap-3">
           <a
             className="rounded-xl bg-orange-500 px-5 py-3 font-medium text-white shadow-lg shadow-orange-500/20 hover:bg-orange-400"
-            href="#"
-            onClick={(e) => e.preventDefault()}
+            href="https://pitertech.com.br"
+            target="_blank"
+            rel="noreferrer"
           >
             Conectar loja (OAuth)
           </a>
 
           <a
             className="rounded-xl border border-white/15 bg-white/5 px-5 py-3 font-medium text-white/90 hover:bg-white/10"
-            href="#"
-            onClick={(e) => e.preventDefault()}
+            href="https://pitertech.com.br/shopee-export"
+            target="_blank"
+            rel="noreferrer"
           >
             Exportar CSV
           </a>
